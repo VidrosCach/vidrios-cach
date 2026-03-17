@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vidrios y Aluminios Cach</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#0f172a;color:#e5e7eb}
+    header{position:fixed;width:100%;top:0;background:rgba(15,23,42,.9);backdrop-filter:blur(10px);padding:15px 30px;display:flex;justify-content:space-between;align-items:center;z-index:1000}
+    header h1{font-size:18px}
+    nav a{color:#e5e7eb;margin-left:20px;text-decoration:none;font-size:14px}
+    .hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;background:linear-gradient(120deg,#020617,#0f172a)}
+    .hero h2{font-size:42px;max-width:800px}
+    .hero p{margin-top:15px;color:#94a3b8}
+    .btn{margin-top:25px;background:#25D366;color:white;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:600;transition:.3s}
+    .btn:hover{transform:scale(1.05)}
+    section{padding:80px 20px;max-width:1100px;margin:auto}
+    h2{margin-bottom:30px;font-size:28px;text-align:center}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+    .card{background:#111827;padding:25px;border-radius:15px;transition:.3s;border:1px solid #1f2937}
+    .card:hover{transform:translateY(-5px);border-color:#25D366}
+    .premium{border:2px solid gold}
+    .gallery img{width:100%;border-radius:10px}
+    footer{background:#020617;text-align:center;padding:30px;font-size:14px;color:#94a3b8}
+    .whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 4px 10px rgba(0,0,0,.3)}
+
+    *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif
+}
+
+body{
+  background:#0f172a;
+  color:#e5e7eb
+}
+
+/* TODO tu resto de estilos aquí */
+  </style>
+</head>
+<body>
+
+<header>
+
+
+  <h1>Vidrios y Aluminios Cach</h1>
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#lineas">Líneas</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Diseñamos espacios con aluminio y vidrio de alta calidad</h2>
+  <p>Atendemos Hecelchakán, Calkiní, Dzitbalché, Pomuch, Tenabo y todo Campeche.</p>
+  <a class="btn" href="https://wa.me/529967303208?text=Hola,%20quiero%20cotizar%20un%20trabajo">Cotizar por WhatsApp</a>
+</section>
+
+<section id="servicios">
+  <h2>Servicios</h2>
+  <div class="grid">
+    <div class="card">Ventanas de aluminio</div>
+    <div class="card">Puertas de aluminio</div>
+    <div class="card">Canceles de baño</div>
+    <div class="card">Domos</div>
+    <div class="card">Barandales</div>
+  </div>
+</section>
+
+<section id="lineas">
+  <h2>Líneas de Producto</h2>
+  <div class="grid">
+    <div class="card">Línea Económica</div>
+    <div class="card">Línea Estándar</div>
+    <div class="card premium">
+      <h3>Línea Premium</h3>
+      <p>Mayor resistencia, mejor estética y acabados de alto nivel. Ideal para proyectos residenciales exigentes.</p>
+    </div>
+    <div class="card">Línea Española 1400</div>
+    <div class="card">Vidrio Templado</div>
+  </div>
+</section>
+
+<section id="galeria">
+  <h2>Trabajos Realizados</h2>
+ <div class="grid gallery">
+
+  <div>
+    <img src="3.jpeg">
+    <p>Puerta de aluminio con diseño moderno</p>
+  </div>
+
+  <div>
+    <img src="23.jpeg">
+    <p>Puerta residencial con acabado elegante</p>
+  </div>
+
+  <div>
+    <img src="31.jpeg">
+    <p>Puerta abatible premium de gran formato</p>
+  </div>
+ 
+
+</div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p style="text-align:center">Tel: 996 730 3208</p>
+  <div style="text-align:center">
+    <a class="btn" href="https://wa.me/529967303208?text=Hola,%20quiero%20cotizar">Enviar mensaje</a>
+  </div>
+</section>
+
+<a class="whatsapp" href="https://wa.me/529967303208?text=Hola,%20quiero%20cotizar">WhatsApp</a>
+
+<footer>
+  <p>© 2026 Vidrios y Aluminios Cach</p>
+</footer>
+
+</body>
+</html>
